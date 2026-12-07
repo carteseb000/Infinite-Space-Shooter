@@ -1,0 +1,11 @@
+{
+  "lang": "en-us",
+  "name": "Infinite Space Shooter",
+  "short_name": "Space Shooter",
+  "description": "A game about shooting asteroids that fall toward the player.",
+  "start_url": "./",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "landscape",
+  "display": "standalone"
+}
